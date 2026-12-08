@@ -1,4 +1,4 @@
-# Persona Chat: Which AI Personalities Feel More Human?
+# Adaptive AI Personas: Preferences and Perceived Humanity
 
 [![Python](https://img.shields.io/badge/Python-3.9+-yellow?logo=python&logoColor=white)](https://www.python.org/)
 [![Ollama](https://img.shields.io/badge/Ollama-local%20LLM-black)](https://ollama.com)
