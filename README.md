@@ -11,7 +11,7 @@ By Sebastian Vargas and Denisse Saucedo
 ## Summary
 
 Command-line chat program with multiple independent AI personalities
-(Professional, Tutor, Listener, Companion), running locally with Ollama.
+(Professional, Life Tutor, Listener, Companion), running locally with Ollama.
 The user chooses which agent answers. The project explores which personality
 styles make people more willing to accept an AI and perceive it as human-like.
 No internet, API key, or cost is needed after the one-time model download.
@@ -39,7 +39,10 @@ repo-name/
 ├── .gitignore
 ├── requirements.txt
 ├── code/       # main.py (chat loop), prompts.py (personality prompts)
-├── Poster/report # poster.pdf and report.pdf
+├── Poster/  # poster.pdf 
+├── report/ # report.pdf
+├── data/ # CSV of the survey
+├── results/ # Sample output of code
 ```
 
 ---
@@ -132,7 +135,7 @@ How was that? Did I make it easy to understand? Do you have any questions or wou
 
  ### All questions summary:
 
-1) **Which model do you prefer?** Across 34 total responses (19 answered only this question and 15 answered all questions), The Professional received 14 votes (8 incomplete + 6 complete), The listener received 12 (8 incomplete + 4 complete), The companion received 7 (3 incomplete + 4 complete), and The Life Tutor received 1 (1 incomplete + 0 complete). 
+1) **Which model do you prefer?** Across 34 total responses (20 answered only this question and 14 answered all questions), The Professional received 14 votes (8 incomplete + 6 complete), The listener received 12 (8 incomplete + 4 complete), The companion received 7 (3 incomplete + 4 complete), and The Life Tutor received 1 (1 incomplete + 0 complete). 
 2) **How often do you interact with AI assistants?** Across 15 responses, 5 interact Daily, 4 a few times a week, 3 rarely, 2 a few times a month, and 1 never.
 3) **What is the most important quality you look for in an AI assistant?** Across 15 responses, 10 prioritized fast and accurate answers, 3 clear communication, 1 friendly personality, and 1 emotional understanding.
 4) **Would you prefer having access to all four personalities instead of using one generic AI assistant?** Across 15 responses, 10 answered Yes, 4 answered Not Sure, and 1 answered No. 
